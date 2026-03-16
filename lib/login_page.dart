@@ -15,7 +15,7 @@ class _LoginPageState extends State<LoginPage> {
 
   void login() {
     // Kept your original logic
-    if (userController.text == "gersh" && passController.text == "1234") {
+    if (userController.text == "Admin" && passController.text == "987456") {
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(builder: (_) => const HomeScreen()),
